@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">美篇无水印</string>
+    <string name="module_description">美篇去水印（libxposed API 102）：还原七牛水印样式 URL，保存无水印图片/视频</string>
+</resources>
